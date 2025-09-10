@@ -1,0 +1,18 @@
+<<<<<<< HEAD
+runtime: nodejs18
+env: standard
+
+handlers:
+  - url: /.*
+    script: auto
+    secure: always
+  - url: .*
+    script: auto
+=======
+runtime: nodejs
+env: flex
+
+runtime_config:
+  nodejs_version: "21.4.0"
+  operating_system: "ubuntu22"
+>>>>>>> 64b591b9e2f55770c6ce6bfde3625f6e7d0e1c38
